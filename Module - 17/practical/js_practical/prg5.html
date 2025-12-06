@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day of the Week - Switch Statement</title>
+</head>
+<body>
+    <h1>Find the Day of the Week</h1>
+
+    <script>
+        // Ask the user for a number (1–7)
+        let dayNumber = parseInt(prompt("Enter a number (1 for Monday, 2 for Tuesday, ..., 7 for Sunday):"));
+
+        // Use switch statement to display the day name
+        switch(dayNumber) {
+            case 1:
+                alert("Monday");
+                break;
+            case 2:
+                alert("Tuesday");
+                break;
+            case 3:
+                alert("Wednesday");
+                break;
+            case 4:
+                alert("Thursday");
+                break;
+            case 5:
+                alert("Friday");
+                break;
+            case 6:
+                alert("Saturday");
+                break;
+            case 7:
+                alert("Sunday");
+                break;
+            default:
+                alert("Invalid input! Please enter a number between 1 and 7.");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Try-Catch Example - Divide by Zero</title>
+</head>
+<body>
+    <h1>Divide by Zero Example</h1>
+    <p>Check the console (F12 → Console tab) to see the result.</p>
+
+    <script>
+        try {
+            let numerator = 10;
+            let denominator = 0;
+
+            if (denominator === 0) {
+                // Throw a custom error if denominator is zero
+                throw new Error("Cannot divide by zero!");
+            }
+
+            let result = numerator / denominator;
+            console.log("Result:", result);
+        } 
+        catch (error) {
+            // Handle the error and display a message
+            console.error("Error:", error.message);
+        } 
+        finally {
+            console.log("Division attempt completed.");
+        }
+    </script>
+</body>
+</html>

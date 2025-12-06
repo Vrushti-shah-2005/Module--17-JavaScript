@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Do-While Loop Example</title>
+</head>
+<body>
+    <h1>Enter a Number Greater Than 10</h1>
+
+    <script>
+        let number;
+
+        // Do-while loop: runs at least once
+        do {
+            number = parseInt(prompt("Enter a number greater than 10:"));
+        } while (number <= 10 || isNaN(number)); // repeats if number ≤ 10 or not a number
+
+        alert("Thank you! You entered " + number);
+    </script>
+</body>
+</html>
